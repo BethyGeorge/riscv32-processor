@@ -27,7 +27,7 @@ docs/
 
 ## Team
 
-(Add names)
+Simsons
 
 ## Status
 
